@@ -1,3 +1,5 @@
+
+
 # Firm-Characteristics-and-Chinese-Stock-Market
 
 It is a project that want to accomplish several interesting algorithms to combine features and make predictions. The main reference in the beginning is the paper 'Firm Characteristics and Chinese Stock Market'.
@@ -23,8 +25,8 @@ Two results pictures:
 ![image](https://raw.githubusercontent.com/cheng-zi-ya/Firm-Characteristics-and-Chinese-Stock-Market/main/photos/pls.png)  
 
 
+
 ## Usage
   
-factor_test_monthly.py： backtesting and evaluation on single factors.
+factor_test_monthly.py： backtesting and evaluation on single factors; fivefactor_monthly.csv is required for the five-factor model.
 fm.py, pca.py, pls.py和fc.py： algorithms to combine factors.
-
